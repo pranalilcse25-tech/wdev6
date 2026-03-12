@@ -1,0 +1,109 @@
+<html>
+<head>
+<title>Mahadbt Scholarship Registration</title>
+</head>
+<body bgcolor="teak>
+<h2>Mahadbt Scholarship Registration Form</h2>
+<form>
+<fieldset>
+<legend>Personal Information</legend>
+<label>Full Name:</label>
+<label>Enter your first name</label><br>
+<input type="text" placeholder="first name"><br><br>
+
+<label>Enter your middle name</label><br>
+<input typr="text" placeholder="middle name"><br><br>
+
+<label>Enter your last name</label><br>
+<input type="text" placeholder="last name"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+
+<label>Email:</label><br>
+<input type="email" name="email"><br><br>
+
+<label>Mobile Number:</label><br>
+<input type="text" name="mobile"><br><br>
+
+<label>Region:</label>
+<select>
+<option>Nagpur</option>
+<option>Pune</option>
+<option>Nashik</option>
+<option>Mumbai</option>
+</select>
+</fieldset>
+<br>
+<fieldset>
+<legend>Educational Information</legend>
+<label>Course:</label>
+<select>
+<option>Select Course</option>
+<option>BCA</option>
+<option>BSc</option>
+<option>BCom</option>
+<option>Engineering</option>
+</select>
+<br><br>
+<br>
+select your institute: <br>
+<select>
+<option>S.B jain</option>
+<option>YCCE</option>
+<option> JD </option>
+<option> IIIT nagpur</option>
+</select><br><br><br>
+<label>Year of Study:</label>
+<select>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+<br>
+</fieldset>
+<br>
+<fieldset>
+<legend>Scholarship Details</legend>
+<label>Category:</label>
+<select>
+<option>Select Category</option>
+<option>SC</option>
+<option>ST</option>
+<option>OBC</option>
+<option>OPEN</option>
+<option>EWS</option>
+</select>
+<br><br>
+<label>Required Documents:</label><br>
+
+<input type="checkbox"> Aadhar Card<br>
+<input type="checkbox"> Income Certificate<br>
+<input type="checkbox"> Caste Certificate<br>
+
+<br><br>
+ scholarship type :- <br>
+<input type ="checkbox" name="scholarship" value="post"> post Matric Scholarship><br>
+<input type ="checkbox" name="scholarship" value="merit">Merit based sccholarship<br>
+<input type ="checkbox" name="scholarship" value="minority">minority scolarship<br>
+</fieldset>
+<fieldset>
+<legend>Bank details :-</legend><br>
+Bank details :
+<input type="text"><br><br>
+Account number:
+<input type="text"><br><br>
+IFSC code:
+<input type="text" <br><br>
+<br>
+</fieldset>
+<br><br>
+<br>
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+</form>
+</body>
+</html>
